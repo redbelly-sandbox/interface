@@ -145,7 +145,7 @@
     "storybook": "8.5.2",
     "storybook-addon-pseudo-states": "4.0.2",
     "swc-loader": "0.2.6",
-    "terser": "5.24.0",
+    "terser": "5.51.3",
     "terser-webpack-plugin": "5.3.9",
     "tsafe": "1.6.4",
     "typescript": "5.8.3",
