@@ -51,7 +51,7 @@
     "redux-saga": "1.2.2",
     "symbol-observable": "4.0.0",
     "typed-redux-saga": "1.5.0",
-    "ua-parser-js": "1.0.37",
+    "ua-parser-js": "1.0.42",
     "ui": "workspace:^",
     "uniswap": "workspace:^",
     "utilities": "workspace:^",
